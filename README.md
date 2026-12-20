@@ -1,77 +1,138 @@
+<!-- ============ HEADER ============ -->
 <div align="center">
 
-# Arjun Mahesh
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1d6fa5,100:39d0ff&height=230&section=header&text=Arjun%20Mahesh&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Teaching%20machines%20to%20read%20hearts%2C%20brains%20and%20signals&descSize=18&descAlignY=58" width="100%" alt="header" />
 
-**M.Sc. AI/ML @ IIIT Lucknow · Machine learning for medical imaging, clinical signals and climate risk**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=39D0FF&center=true&vCenter=true&width=720&lines=M.Sc.+AI%2FML+%40+IIIT+Lucknow;Medical+imaging+%C2%B7+ICU+signals+%C2%B7+ECG;Uncertainty+quantification+%26+explainable+AI;Interpretable+ML+with+Tsetlin+Machines" alt="typing" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Medical+imaging+%26+clinical+time-series;Uncertainty+quantification+%26+explainable+AI;Interpretable+ML+with+Tsetlin+Machines;Reliable+ML+on+noisy+real-world+data" alt="Typing SVG" />
+<br/>
+
+<img src="assets/ecg.svg" width="760" alt="animated ECG" />
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arjun%20Mahesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arjun-mahesh-00a118382)
-[![GitHub followers](https://img.shields.io/github/followers/Arjuuuu07?style=for-the-badge&logo=github&color=24292e)](https://github.com/Arjuuuu07?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=Arjuuuu07&color=39d0ff&style=for-the-badge&label=VISITORS)
 
 </div>
 
 ---
 
-## 👨‍🔬 About
+## 🧬 The lab
 
-I build ML and deep learning pipelines that hold up on noisy real-world data. In the last year I've done four research and industry internships, including a **deployed flood-risk system funded by the Govt. of Uttar Pradesh**. I moved into AI/ML from a Plant Science background through self-study (IIT JAM 2025, Mathematical Statistics, **AIR 1219**).
+> I build ML pipelines that stay reliable on **noisy, real-world data**: CT scans, ECG photos, ICU vital-sign streams and flood sensors.
+> Four internships in a year (IIT Bombay, IISER TVM, IIT Palakkad, IIIT Lucknow), including a **deployed flood-risk system funded by the Govt. of Uttar Pradesh**.
+> I came into AI/ML from Plant Science through self-study (IIT JAM 2025, **AIR 1219**).
 
-## 🧪 Experience
+<div align="center">
+<img src="assets/neural.svg" width="640" alt="animated neural network" />
+</div>
 
-| Where | What |
-|---|---|
-| **IIT Bombay, KCDH** · Image Processing & AI/ML Intern | Hybrid intracranial haemorrhage detection on brain CT (**~98.5% accuracy, ~0.99 ROC-AUC**); mammography landmark localization with U-Nets |
-| **IISER Thiruvananthapuram** · Research Intern | Uncertainty estimation for brain MRI reconstruction on fastMRI |
-| **IIT Palakkad** · Research Intern | Adaptive binarization for Tsetlin Machines (paper targeting **ISTM 2027**) |
-| **Climate Resilience Observatory, IIIT Lucknow** · Data Science Intern | End-to-end flood-risk prediction system, deployed, funded by the Govt. of Uttar Pradesh |
+---
 
-## 🚀 Featured projects
+## 🔭 What I'm working on
 
-### 🫀 [OptECG](https://github.com/Arjuuuu07/OptECG): lightweight ECG classification from images
-Extracts the Lead-II waveform from ECG photos and classifies Normal / Abnormal Heartbeat / MI using a **26K-parameter Conv1D**.
-**0.921** 5-fold CV accuracy vs 0.917 for ResNet50, with **~950× fewer parameters** and **~30× faster training**. Includes an upload-and-predict web app.
+| | Focus | Highlight |
+|---|---|---|
+| 🧠 | **Brain CT** at IIT Bombay (KCDH) | Haemorrhage detection, **~98.5% accuracy, ~0.99 ROC-AUC** |
+| 🩻 | **Mammography** | U-Net landmark localization and calcification classifier |
+| 🌀 | **MRI uncertainty** at IISER TVM | Predictive uncertainty on fastMRI |
+| 🧩 | **Tsetlin Machines** at IIT Palakkad | Paper in preparation for **ISTM 2027** |
+| 🌊 | **Flood risk**, IIIT Lucknow | Deployed end to end for the Govt. of Uttar Pradesh |
 
-### 🏥 [F.T: ICU Early Warning System](https://github.com/Arjuuuu07/F.T-Physiological-Instability-Detection-Engine)
-Hybrid rule-based, temporal-stabilization and CNN-GRU system with 12 hidden-instability phenotypes and explainable alerts, trained on 2.3M+ observations (381 patients, VitalDB).
-**82.6% at-risk recall · 0.895 AUPRC · ~15-minute early warning.**
+---
 
-### 🧩 [TM-ADAPTIVE-BINARISATION](https://github.com/Arjuuuu07/TM-ADAPTIVE-BINARISATION): adaptive binarization for Tsetlin Machines
-Iterative cut-point refinement using Tsetlin Automata state feedback, adding resolution only where it helps.
-**Improved accuracy on 8/8 public tabular datasets** over Thermometer, Literal Budget and Weighted Clause baselines (up to **+9.0 pts** on Diabetes).
+## 🧪 Experiments (featured projects)
 
-### 🖼️ [RLE-Classifier](https://github.com/Arjuuuu07/RLE-Classifier): run-length encoding instead of raw pixels
-Two-branch Conv1D with gated cross-attention on run-length features: **~44% fewer parameters** and **~19× fewer MACs** than a matched CNN across 4 datasets. **+13.8 pts** on breast ultrasound (BUSI).
+<table>
+<tr>
+<td width="50%" align="center">
 
-### 🔍 [Model-T](https://github.com/Arjuuuu07/Model-T-Training-with-Partially-Known-Hidden-Variables): training with partially known hidden variables
-Predicts target ranges when features are missing, using latent-variable recovery and kNN-based uncertainty estimates.
+<a href="https://github.com/Arjuuuu07/OptECG"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=OptECG&theme=tokyonight&hide_border=true" alt="OptECG" /></a>
 
-## 🛠️ Tech stack
+**0.921** CV accuracy · **26K** params · **~950×** smaller than ResNet50
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+</td>
+<td width="50%" align="center">
 
-**ML/DL:** CNNs · GRU/LSTM · U-Net · LightGBM · CatBoost · uncertainty quantification · model calibration
+<a href="https://github.com/Arjuuuu07/F.T-Physiological-Instability-Detection-Engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=F.T-Physiological-Instability-Detection-Engine&theme=tokyonight&hide_border=true" alt="F.T ICU early warning" /></a>
 
-## 📊 GitHub stats
+**0.895** AUPRC · **82.6%** at-risk recall · **~15 min** early warning
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+<a href="https://github.com/Arjuuuu07/TM-ADAPTIVE-BINARISATION"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=TM-ADAPTIVE-BINARISATION&theme=tokyonight&hide_border=true" alt="TM adaptive binarisation" /></a>
+
+Better on **8/8** tabular datasets · up to **+9.0 pts**
+
+</td>
+<td width="50%" align="center">
+
+<a href="https://github.com/Arjuuuu07/RLE-Classifier"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=RLE-Classifier&theme=tokyonight&hide_border=true" alt="RLE classifier" /></a>
+
+**~44%** fewer params · **~19×** fewer MACs · **+13.8 pts** on BUSI
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+- 🔍 [**Model-T**](https://github.com/Arjuuuu07/Model-T-Training-with-Partially-Known-Hidden-Variables): predicts target ranges when features are missing, using latent recovery and kNN uncertainty
+
+</details>
+
+---
+
+## ⚙️ Toolbox
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Arjuuuu07&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arjuuuu07&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+**U-Net · CNN · GRU/LSTM · LightGBM · CatBoost · uncertainty quantification · calibration**
 
 </div>
 
-## 📫 Connect
+---
 
-Open to research and ML roles in medical AI, and to collaboration on explainable and interpretable ML.
+## 📈 Lab notebook (GitHub activity)
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Arjuuuu07&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arjuuuu07&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arjuuuu07&theme=react-dark&hide_border=true&bg_color=0d1117&color=39d0ff&line=1d6fa5&point=ffffff" width="95%" alt="activity graph" />
+
+</div>
+
+---
+
+## 🤝 Let's collaborate
+
+Open to **research and ML roles in medical AI**, and to collaborations on explainable and interpretable ML.
 Reach me on [LinkedIn](https://www.linkedin.com/in/arjun-mahesh-00a118382).
+
+<!-- ============ FOOTER ============ -->
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=7FB7E6&center=true&vCenter=true&width=520&height=30&lines=Thanks+for+stopping+by+%F0%9F%91%8B;Got+an+idea%3F+Let's+build+it+together.;Keep+curious.+Keep+experimenting.+%F0%9F%A7%AA" alt="footer message" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39d0ff,50:1d6fa5,100:0d1117&height=110&section=footer" width="100%" alt="footer" />
+
+</div>
