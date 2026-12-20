@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" width="800" height="270" role="img" aria-label="Animated neural network">
+<style>
+.n{animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.35;r:7}50%{opacity:1;r:10}}
+.e{opacity:.12;animation:fl 3s ease-in-out infinite}
+@keyframes fl{0%,100%{opacity:.08}50%{opacity:.55}}
+</style>
+<defs><filter id="g" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="800" height="270" rx="14" fill="#0d1117"/>
+<line x1="110" y1="30" x2="303" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.71s"/>
+<line x1="110" y1="30" x2="303" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.31s"/>
+<line x1="110" y1="30" x2="303" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.19s"/>
+<line x1="110" y1="30" x2="303" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.46s"/>
+<line x1="110" y1="30" x2="303" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.2s"/>
+<line x1="110" y1="30" x2="303" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.2s"/>
+<line x1="110" y1="97" x2="303" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.75s"/>
+<line x1="110" y1="97" x2="303" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.4s"/>
+<line x1="110" y1="97" x2="303" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.3s"/>
+<line x1="110" y1="97" x2="303" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.67s"/>
+<line x1="110" y1="97" x2="303" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.61s"/>
+<line x1="110" y1="97" x2="303" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.83s"/>
+<line x1="110" y1="163" x2="303" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.52s"/>
+<line x1="110" y1="163" x2="303" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.32s"/>
+<line x1="110" y1="163" x2="303" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.64s"/>
+<line x1="110" y1="163" x2="303" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.78s"/>
+<line x1="110" y1="163" x2="303" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.49s"/>
+<line x1="110" y1="163" x2="303" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.42s"/>
+<line x1="110" y1="230" x2="303" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.4s"/>
+<line x1="110" y1="230" x2="303" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.58s"/>
+<line x1="110" y1="230" x2="303" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.93s"/>
+<line x1="110" y1="230" x2="303" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.88s"/>
+<line x1="110" y1="230" x2="303" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.2s"/>
+<line x1="110" y1="230" x2="303" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.56s"/>
+<line x1="303" y1="30" x2="497" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.64s"/>
+<line x1="303" y1="30" x2="497" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.26s"/>
+<line x1="303" y1="30" x2="497" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.82s"/>
+<line x1="303" y1="30" x2="497" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.02s"/>
+<line x1="303" y1="30" x2="497" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.52s"/>
+<line x1="303" y1="30" x2="497" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.53s"/>
+<line x1="303" y1="70" x2="497" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.42s"/>
+<line x1="303" y1="70" x2="497" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.27s"/>
+<line x1="303" y1="70" x2="497" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.8s"/>
+<line x1="303" y1="70" x2="497" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.6s"/>
+<line x1="303" y1="70" x2="497" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.64s"/>
+<line x1="303" y1="70" x2="497" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.9s"/>
+<line x1="303" y1="110" x2="497" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.73s"/>
+<line x1="303" y1="110" x2="497" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.72s"/>
+<line x1="303" y1="110" x2="497" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.65s"/>
+<line x1="303" y1="110" x2="497" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.54s"/>
+<line x1="303" y1="110" x2="497" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.53s"/>
+<line x1="303" y1="110" x2="497" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.24s"/>
+<line x1="303" y1="150" x2="497" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.8s"/>
+<line x1="303" y1="150" x2="497" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.29s"/>
+<line x1="303" y1="150" x2="497" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.48s"/>
+<line x1="303" y1="150" x2="497" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.92s"/>
+<line x1="303" y1="150" x2="497" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.44s"/>
+<line x1="303" y1="150" x2="497" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.13s"/>
+<line x1="303" y1="190" x2="497" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.14s"/>
+<line x1="303" y1="190" x2="497" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.88s"/>
+<line x1="303" y1="190" x2="497" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.84s"/>
+<line x1="303" y1="190" x2="497" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.6s"/>
+<line x1="303" y1="190" x2="497" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.41s"/>
+<line x1="303" y1="190" x2="497" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.03s"/>
+<line x1="303" y1="230" x2="497" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.99s"/>
+<line x1="303" y1="230" x2="497" y2="70" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.59s"/>
+<line x1="303" y1="230" x2="497" y2="110" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.24s"/>
+<line x1="303" y1="230" x2="497" y2="150" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.61s"/>
+<line x1="303" y1="230" x2="497" y2="190" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.9s"/>
+<line x1="303" y1="230" x2="497" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.83s"/>
+<line x1="497" y1="30" x2="690" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.07s"/>
+<line x1="497" y1="30" x2="690" y2="130" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.24s"/>
+<line x1="497" y1="30" x2="690" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.96s"/>
+<line x1="497" y1="70" x2="690" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.68s"/>
+<line x1="497" y1="70" x2="690" y2="130" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.71s"/>
+<line x1="497" y1="70" x2="690" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.3s"/>
+<line x1="497" y1="110" x2="690" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.18s"/>
+<line x1="497" y1="110" x2="690" y2="130" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.69s"/>
+<line x1="497" y1="110" x2="690" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.3s"/>
+<line x1="497" y1="150" x2="690" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.85s"/>
+<line x1="497" y1="150" x2="690" y2="130" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.71s"/>
+<line x1="497" y1="150" x2="690" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.99s"/>
+<line x1="497" y1="190" x2="690" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.53s"/>
+<line x1="497" y1="190" x2="690" y2="130" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:1.38s"/>
+<line x1="497" y1="190" x2="690" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:0.13s"/>
+<line x1="497" y1="230" x2="690" y2="30" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.09s"/>
+<line x1="497" y1="230" x2="690" y2="130" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.69s"/>
+<line x1="497" y1="230" x2="690" y2="230" stroke="#39d0ff" stroke-width="0.8" class="e" style="animation-delay:2.86s"/>
+<circle cx="110" cy="30" r="9" fill="#39d0ff" class="n" style="animation-delay:0.29s" filter="url(#g)"/>
+<circle cx="110" cy="97" r="9" fill="#39d0ff" class="n" style="animation-delay:0.38s" filter="url(#g)"/>
+<circle cx="110" cy="163" r="9" fill="#39d0ff" class="n" style="animation-delay:0.01s" filter="url(#g)"/>
+<circle cx="110" cy="230" r="9" fill="#39d0ff" class="n" style="animation-delay:0.12s" filter="url(#g)"/>
+<circle cx="303" cy="30" r="9" fill="#7c5cff" class="n" style="animation-delay:0.99s" filter="url(#g)"/>
+<circle cx="303" cy="70" r="9" fill="#7c5cff" class="n" style="animation-delay:0.91s" filter="url(#g)"/>
+<circle cx="303" cy="110" r="9" fill="#7c5cff" class="n" style="animation-delay:0.76s" filter="url(#g)"/>
+<circle cx="303" cy="150" r="9" fill="#7c5cff" class="n" style="animation-delay:0.98s" filter="url(#g)"/>
+<circle cx="303" cy="190" r="9" fill="#7c5cff" class="n" style="animation-delay:0.85s" filter="url(#g)"/>
+<circle cx="303" cy="230" r="9" fill="#7c5cff" class="n" style="animation-delay:0.93s" filter="url(#g)"/>
+<circle cx="497" cy="30" r="9" fill="#7c5cff" class="n" style="animation-delay:1.32s" filter="url(#g)"/>
+<circle cx="497" cy="70" r="9" fill="#7c5cff" class="n" style="animation-delay:1.28s" filter="url(#g)"/>
+<circle cx="497" cy="110" r="9" fill="#7c5cff" class="n" style="animation-delay:1.38s" filter="url(#g)"/>
+<circle cx="497" cy="150" r="9" fill="#7c5cff" class="n" style="animation-delay:1.25s" filter="url(#g)"/>
+<circle cx="497" cy="190" r="9" fill="#7c5cff" class="n" style="animation-delay:1.35s" filter="url(#g)"/>
+<circle cx="497" cy="230" r="9" fill="#7c5cff" class="n" style="animation-delay:1.58s" filter="url(#g)"/>
+<circle cx="690" cy="30" r="9" fill="#ff5d73" class="n" style="animation-delay:1.93s" filter="url(#g)"/>
+<circle cx="690" cy="130" r="9" fill="#ff5d73" class="n" style="animation-delay:1.8s" filter="url(#g)"/>
+<circle cx="690" cy="230" r="9" fill="#ff5d73" class="n" style="animation-delay:1.82s" filter="url(#g)"/>
+<text x="110" y="258" text-anchor="middle" font-family="monospace" font-size="12" fill="#7fb7e6">input</text>
+<text x="303" y="258" text-anchor="middle" font-family="monospace" font-size="12" fill="#7fb7e6">hidden</text>
+<text x="497" y="258" text-anchor="middle" font-family="monospace" font-size="12" fill="#7fb7e6">hidden</text>
+<text x="690" y="258" text-anchor="middle" font-family="monospace" font-size="12" fill="#7fb7e6">output</text>
+</svg>
