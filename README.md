@@ -48,6 +48,22 @@
 <tr>
 <td width="50%" align="center">
 
+<a href="https://github.com/Arjuuuu07/RLE-Classifier"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=RLE-Classifier&theme=tokyonight&hide_border=true" alt="RLE-Vision" /></a>
+
+**RLE-Vision:** **~44%** fewer params · **~19×** fewer MACs · **+13.8 pts** on BUSI
+
+</td>
+<td width="50%" align="center">
+
+<a href="https://github.com/Arjuuuu07/Study_BOT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=Study_BOT&theme=tokyonight&hide_border=true" alt="Study Bot" /></a>
+
+**Study Bot:** RAG tutor · page citations · quizzes · explainer videos
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
 <a href="https://github.com/Arjuuuu07/m-optecg-Lightweight-ECG-Classification-from-Lead-II-Turning-Point-Features"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=m-optecg-Lightweight-ECG-Classification-from-Lead-II-Turning-Point-Features&theme=tokyonight&hide_border=true" alt="m-OptECG" /></a>
 
 **m-OptECG:** **0.921** CV accuracy · **26K** params · **~950×** fewer than ResNet50
@@ -57,23 +73,7 @@
 
 <a href="https://github.com/Arjuuuu07/F.T-Physiological-Instability-Detection-Engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=F.T-Physiological-Instability-Detection-Engine&theme=tokyonight&hide_border=true" alt="F.T ICU early warning" /></a>
 
-**0.895** AUPRC · **82.6%** at-risk recall · **~15 min** early warning
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-<a href="https://github.com/Arjuuuu07/TM-ADAPTIVE-BINARISATION"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=TM-ADAPTIVE-BINARISATION&theme=tokyonight&hide_border=true" alt="TM adaptive binarisation" /></a>
-
-Better on **8/8** tabular datasets · up to **+9.0 pts**
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/Arjuuuu07/RLE-Classifier"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=RLE-Classifier&theme=tokyonight&hide_border=true" alt="RLE classifier" /></a>
-
-**~44%** fewer params · **~19×** fewer MACs · **+13.8 pts** on BUSI
+**F.T:** **0.895** AUPRC · **82.6%** at-risk recall · **~15 min** early warning
 
 </td>
 </tr>
@@ -83,6 +83,7 @@ Better on **8/8** tabular datasets · up to **+9.0 pts**
 <summary><b>More projects</b></summary>
 <br/>
 
+- 🧩 [**TM Adaptive Binarisation**](https://github.com/Arjuuuu07/TM-ADAPTIVE-BINARISATION): better on 8/8 tabular datasets, up to +9.0 pts
 - 🔍 [**Model-T**](https://github.com/Arjuuuu07/Model-T-Training-with-Partially-Known-Hidden-Variables): predicts target ranges when features are missing, using latent recovery and kNN uncertainty
 
 </details>
