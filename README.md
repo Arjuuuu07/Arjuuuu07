@@ -48,9 +48,9 @@
 <tr>
 <td width="50%" align="center">
 
-<a href="https://github.com/Arjuuuu07/OptECG"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=OptECG&theme=tokyonight&hide_border=true" alt="OptECG" /></a>
+<a href="https://github.com/Arjuuuu07/m-optecg-Lightweight-ECG-Classification-from-Lead-II-Turning-Point-Features"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arjuuuu07&repo=m-optecg-Lightweight-ECG-Classification-from-Lead-II-Turning-Point-Features&theme=tokyonight&hide_border=true" alt="m-OptECG" /></a>
 
-**0.921** CV accuracy · **26K** params · **~950×** smaller than ResNet50
+**m-OptECG:** **0.921** CV accuracy · **26K** params · **~950×** fewer than ResNet50
 
 </td>
 <td width="50%" align="center">
